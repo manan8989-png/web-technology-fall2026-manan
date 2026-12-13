@@ -1,9 +1,37 @@
+/* author: manan8989-png */
+
+* {
+  box-sizing: border-box;
+}
+
 body {
   font-family: Arial, sans-serif;
-  background-color: #f4f4f4;
   color: #333;
+  background-color: #f4f4f4;
 }
+
 h1 {
-  color: blue;
+  color: tomato;
   text-align: center;
+}
+
+.tagline {
+  font-size: 18px;
+  text-align: center;
+}
+
+.card {
+  width: 300px;
+  padding: 20px;
+  border: 2px solid black;
+  margin: 20px auto;
+  background-color: #ffffff;
+}
+
+.note {
+  color: #1a5276;
+}
+
+#special {
+  color: rgb(255, 0, 0);
 }
